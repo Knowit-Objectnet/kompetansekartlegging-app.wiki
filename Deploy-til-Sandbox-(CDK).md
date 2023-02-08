@@ -1,5 +1,5 @@
 ## Krav
-For å kjøre kompetansekartlegging, er man nødt til å ha [npm](https://nodejs.org/en/) installert.
+For å kjøre kompetansekartlegging, er man nødt til å ha [npm](https://nodejs.org/en/) installert. \
 Man er også nødt til å ha [AWS CLI](https://aws.amazon.com/cli/) og [CDK](https://docs.aws.amazon.com/cdk/v2/guide/work-with.html#work-with-prerequisites) installert.
 
 Alle scriptene er skrevet i shell-script. For å kjøre disse på windows, kan man bruke WSL (Windows Subsystem for Linux) eller Git Bash.
