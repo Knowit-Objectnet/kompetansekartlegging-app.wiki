@@ -21,16 +21,16 @@ Før man deployer Backend til AWS kontoen, er man nødt til å installere NPM pa
 For å gjøre denne prosessen enklere, har vi inkludert et script i Root-mappen kalt "install.sh". Dersom man kjører dette scriptet via kommandoen ./install.sh, vil den gå gjennom hver mappe og kjøre npm install. \
 Dersom man ikke har lyst til å kjøre scriptet, må man kjøre npm install i mappene:
 
-frontend
-frontend-cdk
-cdk
-backend/functions/* (Altså hver under mappe i backend/functions)
-backend/presignup
+* frontend
+* frontend-cdk
+* cdk
+* backend/functions/* (Altså hver under mappe i backend/functions)
+* backend/presignup
 ## Deploy steg
-Gjør export AWS_PROFILE={profilnavn} for å velge korrekt AWS konto
-Kjør cd cdk for å bytte til Backend-mappen
-Kjør cdk bootstrap første gangen man deployer, for å installere CDK Toolkit på AWS kontoen.
-Lag en fil kalt cdk.context.json, og legg til et felt kalt ENV
+1. Gjør export AWS_PROFILE={profilnavn} for å velge korrekt AWS konto
+2. Kjør cd cdk for å bytte til Backend-mappen
+3. Kjør cdk bootstrap første gangen man deployer, for å installere CDK Toolkit på AWS kontoen.
+4. Lag en fil kalt cdk.context.json, og legg til et felt kalt ENV
 i. Dersom man skal deploye til PROD eller DEV så må man legge til felt kalt GOOGLE_ID, GOOGLE_SECRET og AZURE. Legg også til GOOGLE_ID og GOOGLE_SECRET er henholdsvis Google App Id og Google App Secret fra Google Cloud Platform, og brukes til å sette føderert innlogging med google.
 AZURE er metadatalenken til AzureAD for føderert innlogging.
 ii. EXCEL parameteret skrur på excel-apiet, som krever at man har Docker installert og kjørende på PC-en
