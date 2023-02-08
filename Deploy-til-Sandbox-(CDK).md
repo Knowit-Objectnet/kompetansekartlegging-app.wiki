@@ -7,18 +7,18 @@ Alle scriptene er skrevet i shell-script. For å kjøre disse på windows, kan m
 Python scriptene i scripts-mappen krever alle at man har python 3.8, og at man har installert [boto3](https://boto3.amazonaws.com/v1/documentation/api/latest/guide/quickstart.html)
 
 ## Forhåndssteg
-Konfigurer en aws profil ved hjelp av AWS CLI-et som er knyttet opp mot sandbox-kontoen din.
+Konfigurer en aws profil ved hjelp av AWS CLI-et som er knyttet opp mot sandbox-kontoen din. \
 Dette gjøres ved aws configure --profile {profilnavn}
 
-Når man har konfigurert en AWS konto ved hjelp av AWS CLI-et, kan man bruke export AWS_PROFILE={profilnavn} for å si til CDK og AWS SDK at dette er kontoen du ønsker å bruke under denne sesjonen.
+Når man har konfigurert en AWS konto ved hjelp av AWS CLI-et, kan man bruke export AWS_PROFILE={profilnavn} for å si til CDK og AWS SDK at dette er kontoen du ønsker å bruke under denne sesjonen. \
 Dersom man ikke bruker export kommandoen, vil CDK og AWS SDK bruke default profilen fra AWS CLI.
 
 I Windows er kommandoen set AWS_PROFILE={profilnavn} istedet for export
 
 ## Backend Deploy
-Install script
-Før man deployer Backend til AWS kontoen, er man nødt til å installere NPM pakkene til prosjektet. Det er flere nested NPM prosjekter som trenger at man installerer pakkene (Alle lambda funksjonene i backenden, for eksempel, har hver sine pakker).
-For å gjøre denne prosessen enklere, har vi inkludert et script i Root-mappen kalt "install.sh". Dersom man kjører dette scriptet via kommandoen ./install.sh, vil den gå gjennom hver mappe og kjøre npm install.
+### Install script
+Før man deployer Backend til AWS kontoen, er man nødt til å installere NPM pakkene til prosjektet. Det er flere nested NPM prosjekter som trenger at man installerer pakkene (Alle lambda funksjonene i backenden, for eksempel, har hver sine pakker). \
+For å gjøre denne prosessen enklere, har vi inkludert et script i Root-mappen kalt "install.sh". Dersom man kjører dette scriptet via kommandoen ./install.sh, vil den gå gjennom hver mappe og kjøre npm install. \
 Dersom man ikke har lyst til å kjøre scriptet, må man kjøre npm install i mappene:
 
 frontend
