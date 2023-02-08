@@ -10,6 +10,7 @@ Identifier Attribute kan enten være navnet på en provider i Cognito (Eksempel:
 
 ## Manuell Cognito steg
 Etter at en super-admin har lagt til organisasjonen på "Rediger organisasjon" siden, er man nødt til å gå til Cognito i AWS konsollet.
+
 I User-poolet legger man så til 3 grupper.
 
 1. {id-attributten}
