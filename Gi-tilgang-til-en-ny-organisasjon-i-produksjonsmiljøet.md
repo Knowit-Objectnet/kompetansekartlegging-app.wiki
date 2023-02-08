@@ -23,6 +23,7 @@ Når organisasjonen er blitt lagt til via "Rediger organisasjoner" siden, og gru
 ## Python script
 1. Lag en fil kalt parameters.json (hvis ikke allerede laget) og legg til "destination_iam_user" og "destination_userpool_id"
 Hvor "destination_iam_user" er AWS CLI-profilen til miljøet
+
 Og "destination_userpool_id" er Userpool ID-en (eksempel: "eu-central-1_xxxxxxxx")
 2. Kjør kommandoen python add_cognito_groups.py {orgid} i scripts-mappen
 
