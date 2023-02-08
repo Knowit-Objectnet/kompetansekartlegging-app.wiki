@@ -30,10 +30,10 @@ Dersom man ikke har lyst til å kjøre scriptet, må man kjøre npm install i ma
 1. Gjør export AWS_PROFILE={profilnavn} for å velge korrekt AWS konto
 2. Kjør cd cdk for å bytte til Backend-mappen
 3. Kjør cdk bootstrap første gangen man deployer, for å installere CDK Toolkit på AWS kontoen.
-4. Lag en fil kalt cdk.context.json, og legg til et felt kalt ENV
-i. Dersom man skal deploye til PROD eller DEV så må man legge til felt kalt GOOGLE_ID, GOOGLE_SECRET og AZURE. Legg også til GOOGLE_ID og GOOGLE_SECRET er henholdsvis Google App Id og Google App Secret fra Google Cloud Platform, og brukes til å sette føderert innlogging med google.
-AZURE er metadatalenken til AzureAD for føderert innlogging.
-ii. EXCEL parameteret skrur på excel-apiet, som krever at man har Docker installert og kjørende på PC-en
+4. Lag en fil kalt cdk.context.json, og legg til et felt kalt ENV \
+i. Dersom man skal deploye til PROD eller DEV så må man legge til felt kalt GOOGLE_ID, GOOGLE_SECRET og AZURE. Legg også til GOOGLE_ID og GOOGLE_SECRET er henholdsvis Google App Id og Google App Secret fra Google Cloud Platform, og brukes til å sette føderert innlogging med google. \
+AZURE er metadatalenken til AzureAD for føderert innlogging. \
+ii. EXCEL parameteret skrur på excel-apiet, som krever at man har Docker installert og kjørende på PC-en \ \
 ENV er navnet på sandboksmiljøet. Vi støtter kun små bokstaver, tall og bindestrek. Dette burde være unikt for sandboxen (f.eks. "ksandbox") ettersom at Cognito domenet blir bygget opp fra denne. Produksjonsmiljøet har "prod" som ENV verdi, og Devmiljøet har "dev" som ENV verdi. Tom cdk.context.json fil:
 
 For sandbox:
