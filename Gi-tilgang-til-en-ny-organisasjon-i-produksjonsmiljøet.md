@@ -5,6 +5,7 @@ Man trenger at en konto med superadmin rettigheter (en cognito bruker som tilhø
 * Navn-attributten er det navnet som blir synlig på nettsiden (F.eks. i topp-baren)
 * ID-attributten er DynamoDB indeksen til organisasjonen. I neste steg må man lage cognito grupper basert på denne ID-en.
 * Identifier Attribute er attributten som kommer med når brukeren logger inn første gang. Denne blir brukt av PreSignUp trigger for å koble nye kontoer opp mot organisasjonen.
+
 Identifier Attribute kan enten være navnet på en provider i Cognito (Eksempel: "Google" for Knowit objectnet) eller et navn-verdi som kommer fra den fødererte id-provideren (Eksempel: "Knowit Experience Bergen" fra AzureAD-provideren til Knowit).
 
 ## Manuell Cognito steg
