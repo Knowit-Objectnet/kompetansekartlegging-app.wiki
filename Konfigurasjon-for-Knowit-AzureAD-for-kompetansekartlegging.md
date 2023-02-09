@@ -25,6 +25,7 @@ Som over, men:
 
 UserPool:
 * Callback og signout-url `https://kompetanse.knowit.no/` (inkludert /)\
+
 Azure:
 * EntityID: urn:amazon:cognito:sp:eu-central-1_XXXX (ikke klart enda)
 * Reply-URL: https://auth.kompetanse.knowit.no
