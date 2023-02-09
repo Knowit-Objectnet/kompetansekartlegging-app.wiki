@@ -90,8 +90,8 @@ Eksempel parameters.json fil:
 1. Lag og fyll inn parameters.json i scripts-mappen
 2. Kjør migrate_cognito.py scriptet
 ## Nyttige sider
-[AWS Credentials Setup](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html)
-[AWS CDK Docs](https://docs.aws.amazon.com/cdk/api/v2/)
-[AWS SDK Docs](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/)
-[AppSync Transformer](https://github.com/kcwinner/cdk-appsync-transformer)
-[AppSync codegen](https://github.com/kcwinner/advocacy/tree/master/cdk-amplify-appsync-helpers)
+* [AWS Credentials Setup](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html)
+* [AWS CDK Docs](https://docs.aws.amazon.com/cdk/api/v2/)
+* [AWS SDK Docs](https://docs.aws.amazon.com/AWSJavaScriptSDK/v3/latest/)
+* [AppSync Transformer](https://github.com/kcwinner/cdk-appsync-transformer)
+* [AppSync codegen](https://github.com/kcwinner/advocacy/tree/master/cdk-amplify-appsync-helpers)
