@@ -38,21 +38,26 @@ ii. EXCEL parameteret skrur på excel-apiet, som krever at man har Docker instal
 ENV er navnet på sandboksmiljøet. Vi støtter kun små bokstaver, tall og bindestrek. Dette burde være unikt for sandboxen (f.eks. "ksandbox") ettersom at Cognito domenet blir bygget opp fra denne. Produksjonsmiljøet har "prod" som ENV verdi, og Devmiljøet har "dev" som ENV verdi. Tom cdk.context.json fil:
 
 For sandbox:
+```
+{
+   "ENV": "", 
+} 
+```
 
-{ \
-   "ENV": "", \
-} \
 For dev/prod:
+```
+{ 
+    "GOOGLE_ID": "", 
+    "GOOGLE_SECRET": "", 
+    "AZURE": "", 
+    "ENV": "", 
+    "EXCEL":true 
+} 
+```
 
-{ \
-    "GOOGLE_ID": "", \
-    "GOOGLE_SECRET": "", \
-    "AZURE": "", \
-    "ENV": "", \
-    "EXCEL":true \
-} \
-Kjør npm run deploy (Alternativt kan man bruke scriptet "deploybackend.sh" via ./deploybackend.sh)
-Kjør npm run codegen for å generere GraphQL Scriptet som blir brukt i frontend (Dette trengs ikke å gjøre hver gang, bare hvis man har endret på GraphQL schema-et)
+1. Kjør npm run deploy (Alternativt kan man bruke scriptet "deploybackend.sh" via ./deploybackend.sh)
+1.Kjør npm run codegen for å generere GraphQL Scriptet som blir brukt i frontend (Dette trengs ikke å gjøre hver gang, bare hvis man har endret på GraphQL schema-et)
+
 Alternativt kan man kjøre ./deploybackend.sh full i hovedmappen. Da kjøres både npm run deploy og npm run codegen.
 
 ### Frontend Deploy
