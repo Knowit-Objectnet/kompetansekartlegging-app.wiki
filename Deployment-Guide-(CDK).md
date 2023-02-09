@@ -23,7 +23,7 @@ Kjør cdk bootstrap for å installere CDK toolkit i AWS profilen
 
 7. Legg til AZURE; Skal inneholde Azure Metadata link
 
-**Eksempel fil:**
+#### Eksempel fil:
 ```
 {
     "GOOGLE_ID": "xxxxxxx.apps.googleusercontent.com",
@@ -47,21 +47,22 @@ NOTE: Produksjons kontekst verdiene kan bli funnet i Parameter Store med navnet 
 5. Velg “Use your domain”
 6. Dersom det står “Could not find any AWS managed Certificates” på bunnen av siden, trykk “click here”. Dersom det allerede eksisterer et Certificate for auth.kompetanse.knowit.no, velg det.
 7. Dersom man trykket “click here” vil man bli sendt til Amazon Certificate Manager.
-1. Velg “US-east-1” regionen (N. Virginia)
-1. Trykk “Request a certificate”
-1. Trykk “Next”
-1. Skriv inn “auth.kompetanse.knowit.no” under Domain name/Fully Qualified Domain name
-1. Trykk Request
-1. Trykk “View certificate”
-1. Kopier C-NAME name verdien
-1. Åpne kompetanse.knowit.no hosted zonen i Route 53 på kontoen som eier den sonen.
-1. Lag en ny record, velg typen CNAME, lim inn CNAME name verdien fra sertifikatet i Record name og fjern kompetanse.knowit.no. fra den.
-1. Kopier så CNAME value fra sertifikatet og lim inn i CNAME value i Route53.
-1. Trykk “Create Record”
-1. Vent på at Sertifikatet blir godkjent
+    1. Velg “US-east-1” regionen (N. Virginia)
+    1. Trykk “Request a certificate”
+    1. Trykk “Next”
+    1. Skriv inn “auth.kompetanse.knowit.no” under Domain name/Fully Qualified Domain name
+    1. Trykk Request
+    1. Trykk “View certificate”
+    1. Kopier C-NAME name verdien
+    1. Åpne kompetanse.knowit.no hosted zonen i Route 53 på kontoen som eier den sonen.
+    1. Lag en ny record, velg typen CNAME, lim inn CNAME name verdien fra sertifikatet i Record name og fjern kompetanse.knowit.no. fra den.
+    1. Kopier så CNAME value fra sertifikatet og lim inn i CNAME value i Route53.
+    1. Trykk “Create Record”
+    1. Vent på at Sertifikatet blir godkjent
 8. Velg sertifikatet for auth.kompetanse.knowit.no
 9. Trykk Save changes
 10. Kopier Alias target fra Cognito, gå til Route 53 og lag en record med “auth” i recordname, av type CNAME, med CNAME value lik alias target.
+
 ### Legge til Custom domain i API Gateway for ExternalAPI
 1. Gå til API Gateway og velg Custom domain names
 2. Trykk Create
