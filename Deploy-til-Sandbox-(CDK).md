@@ -70,7 +70,7 @@ Igjen er det viktig at man har kjørt export AWS_PROFILE={profilnavn} for å vel
 
 ### Migrering av data
 Eksempel parameters.json fil:
-
+```
 {
     "source_iam_user":"ProdNavn",
     "source_graphql_api_id": "KompetanseStack",
@@ -81,12 +81,14 @@ Eksempel parameters.json fil:
     "destination_graphql_api_id":"KompetanseStack",
     "destination_env":"kstambox"
 }
+```
+
 ### Migrere DynamoDB data
-Lag og fyll inn en parameters.json fil i scripts-mappen.
-Kjør import.py scriptet
+1. Lag og fyll inn en parameters.json fil i scripts-mappen.
+2. Kjør import.py scriptet
 ### Migrere Cognito brukere
-Lag og fyll inn parameters.json i scripts-mappen
-Kjør migrate_cognito.py scriptet
+1. Lag og fyll inn parameters.json i scripts-mappen
+2. Kjør migrate_cognito.py scriptet
 ## Nyttige sider
 [AWS Credentials Setup](https://docs.aws.amazon.com/sdk-for-java/v1/developer-guide/setup-credentials.html)
 [AWS CDK Docs](https://docs.aws.amazon.com/cdk/api/v2/)
