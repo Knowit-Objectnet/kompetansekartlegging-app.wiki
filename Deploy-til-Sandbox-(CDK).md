@@ -56,7 +56,7 @@ For dev/prod:
 ```
 
 1. Kjør npm run deploy (Alternativt kan man bruke scriptet "deploybackend.sh" via ./deploybackend.sh)
-1.Kjør npm run codegen for å generere GraphQL Scriptet som blir brukt i frontend (Dette trengs ikke å gjøre hver gang, bare hvis man har endret på GraphQL schema-et)
+1. Kjør npm run codegen for å generere GraphQL Scriptet som blir brukt i frontend (Dette trengs ikke å gjøre hver gang, bare hvis man har endret på GraphQL schema-et)
 
 Alternativt kan man kjøre ./deploybackend.sh full i hovedmappen. Da kjøres både npm run deploy og npm run codegen.
 
