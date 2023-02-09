@@ -61,11 +61,11 @@ For dev/prod:
 Alternativt kan man kjøre ./deploybackend.sh full i hovedmappen. Da kjøres både npm run deploy og npm run codegen.
 
 ### Frontend Deploy
-Når man utvikler på Sandbox, vil man antageligvis ikke ha behov for å deploye frontend, ettersom at man kan kjøre den lokalt på egen PC.
+Når man utvikler på Sandbox, vil man antageligvis ikke ha behov for å deploye frontend, ettersom at man kan kjøre den lokalt på egen PC. \
 For å kjøre frontend lokalt på egen PC, bruk kommandoen cd frontend etterfulgt av npm start eller npm run start.
 
 Dersom man ønsker å deploye frontenden til AWS for å teste at deploystacken fremdeles virker, kan man gå til hovedmappen og kjøre "deployfrontend.sh" scriptet ./deployfrontend.sh.
-Scriptet går da inn i frontend-mappen og kjører npm run build, og går så inn i frontend-cdk mappen og kjører cdk deploy.
+Scriptet går da inn i frontend-mappen og kjører npm run build, og går så inn i frontend-cdk mappen og kjører cdk deploy. \
 Igjen er det viktig at man har kjørt export AWS_PROFILE={profilnavn} for å velge rett AWS konto.
 
 ### Migrering av data
