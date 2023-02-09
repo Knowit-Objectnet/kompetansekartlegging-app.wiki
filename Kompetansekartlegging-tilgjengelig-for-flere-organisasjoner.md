@@ -6,7 +6,7 @@ I første omgang ønsker vi endre løsningen så Knowit Experience Bergen kan lo
 ## Arkitektur
 Dagens arkitektur for løsningen er beskrevet her:
 
-[[/imgs/arkitektur/kompetansekartlegging-gui.png]]
+[[/imgs/arkitektur/kompetansekartlegging-gui.png]] ??
 
 ## Behov for endringer (overordnet)
 Integrasjon mot Azure AD finnes ikke i dag. Her må drift involveres for riktige rettigheter mot konsern-AD. Foreløpig implementerer vi manuelt, men på sikt ønsker vi oss mulighet til å dynamisk kunne legge på flere Azure ADer eller andre autentiseringskilder. Hvilken organisasjon du tilhører eksisterer i AD i dag og brukes som utgangspunkt.
