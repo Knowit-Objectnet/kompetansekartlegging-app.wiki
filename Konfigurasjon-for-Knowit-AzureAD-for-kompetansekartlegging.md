@@ -17,14 +17,14 @@ Følgende endringer i gjort manuelt (dette bør scriptes):
 
 Kontaktperson hos Knowit i Sverige og som styrer AD er: Hans-Johan Håland <Hans-Johan.Haland@knowit.se>.Han har satt opp følgende i Azure:
 * EntityID: urn:amazon:cognito:sp:eu-central-1_yC8wOATLL
-* Reply-URL: https://auth.dev.kompetanse.knowit.no
+* Reply-URL: `https://auth.dev.kompetanse.knowit.no`
 * Mapping til custom field company
 
 ## Prod-miljø
 Som over, men:
 
 UserPool:
-* Callback og signout-url `https://kompetanse.knowit.no/` (inkludert /)\
+* Callback og signout-url https://kompetanse.knowit.no/ (inkludert /)\
 
 Azure:
 * EntityID: urn:amazon:cognito:sp:eu-central-1_XXXX (ikke klart enda)
