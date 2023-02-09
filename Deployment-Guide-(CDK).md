@@ -34,7 +34,7 @@ Kjør cdk bootstrap for å installere CDK toolkit i AWS profilen
 }
 ```
 
-8. Kjør npm run deploy (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen) \
+8. Kjør npm run deploy (Eller kjør deploybackend.sh scriptet i kompetansekartlegging-app folderen) 
 
 NOTE: Produksjons kontekst verdiene kan bli funnet i Parameter Store med navnet ProductionCDK_Context på Kompetansekartlegging-prod-b kontoen (#780493740934)
 
