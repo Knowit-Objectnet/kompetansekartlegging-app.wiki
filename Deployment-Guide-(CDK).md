@@ -4,9 +4,9 @@ For å minimere nede tid, gjør først Backend Deploymentstegene og Frontend Dep
 Dette prosjektet krever at man har npm og cdk installert.
 
 ## Setup
-Kjør echo AWS_PROFILE={AWS CLI Profilnavn}
-Gå til cdk-mappen
-Kjør cdk bootstrap for å installere CDK toolkit i AWS profilen
+Kjør echo AWS_PROFILE={AWS CLI Profilnavn} \
+Gå til cdk-mappen \
+Kjør cdk bootstrap for å installere CDK toolkit i AWS profilen \
 
 ## Backend deploy steg
 1. Kjør npm install i cdk folder, samt i src-folder til funksjoner i backend og i presigup folderen. Alternativt, kjør install.sh scriptet i cdk eller toppfolder
